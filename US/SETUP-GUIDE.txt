@@ -1,0 +1,27 @@
+A Lifetime in the Making: setup
+
+1. In config.js, put the values from your Firebase "firebaseConfig" between the quotes
+   (apiKey, authDomain, projectId, appId). Save as plain text.
+
+2. In Firebase > Firestore Database > Rules, replace everything with the text below,
+   put your two Gmail addresses in lowercase, and click Publish.
+   Type the real addresses only in Firebase, never in a file on GitHub.
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email in ['your@gmail.com', 'his@gmail.com'];
+    }
+  }
+}
+
+3. Upload index.html and config.js to your GitHub repository, then
+   Settings > Pages > Deploy from a branch > main > / (root) > Save.
+
+4. In Firebase > Authentication > Settings > Authorized domains, add:
+   ashwini-vagadia123.github.io
+
+Your link: https://ashwini-vagadia123.github.io/US/

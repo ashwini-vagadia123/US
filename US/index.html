@@ -1,0 +1,146 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Lifetime in the Making</title>
+<meta name="claude:search" content="A shared relationship journal and couple bucket list. Add plans with dates, tick them off or strike them through, keep photos, and play with two cute characters when both are online. Modern editorial look with festive accents.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf4f3;--card:#fff;--ink:#3a1621;--soft:#7d5f67;--line:#ecd9da;--accent:#8c2339;--gold:#e8a33d;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1f0e14;--card:#2d161e;--ink:#fbecee;--soft:#c5a4ac;--line:#4a2833;--accent:#f08a9d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1f0e14;--card:#2d161e;--ink:#fbecee;--soft:#c5a4ac;--line:#4a2833;--accent:#f08a9d;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+.toran{height:16px;background:radial-gradient(circle at 12px 0,var(--gold) 11px,transparent 12px) 0 0/24px 16px}
+main{max-width:720px;margin:auto;padding:16px}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0}h1{font-size:clamp(2.4rem,11vw,4.2rem);margin:20px 0 8px}h2{font-size:1.6rem;margin:40px 0 12px}
+p{margin:4px 0;color:var(--soft)}
+button,input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-width:0}
+button{cursor:pointer}button.on,.go{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--gold)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.row>input{flex:1 1 160px}
+body{background:linear-gradient(160deg,#ffd9e2,#ffe9c2 35%,#d5efe7 65%,#e4dcff) fixed}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body{background:linear-gradient(160deg,#3b1224,#3a2812 35%,#10312d 65%,#251d45) fixed}}
+:root[data-theme=dark] body{background:linear-gradient(160deg,#3b1224,#3a2812 35%,#10312d 65%,#251d45) fixed}
+:root{--soft:#6a4650}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--soft:#d3b5bd}}:root[data-theme=dark]{--soft:#d3b5bd}
+#stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}#stats div{background:var(--card);border-radius:14px;padding:10px;text-align:center;overflow-wrap:anywhere}#stats b{display:block;font:600 1.5rem Fraunces,serif;color:var(--accent)}
+.who svg *{transition:transform .4s}.torso{animation:breathe 3s ease-in-out infinite}@keyframes breathe{50%{transform:translateY(-2px)}}
+.eyes{animation:blink 4s infinite;transform-origin:45px 40px}@keyframes blink{95%{transform:scaleY(.1)}}
+.aL{transform-origin:31px 76px}.aR{transform-origin:59px 76px}.lL{transform-origin:38px 108px}.lR{transform-origin:52px 108px}
+.walk .lL,.walk .lR{animation:step .35s ease-in-out 2}.walk .lR{animation-direction:reverse}@keyframes step{25%{transform:rotate(18deg)}75%{transform:rotate(-18deg)}}
+.hug #A .aR,.near #A .aR{transform:rotate(-75deg)}.hug #B .aL,.near #B .aL{transform:rotate(75deg)}
+.dance .who svg{animation:dance .6s ease-in-out 4}@keyframes dance{25%{transform:translateY(-14px) rotate(-8deg)}75%{transform:translateY(-14px) rotate(8deg)}}.dance .aL{transform:rotate(140deg)}.dance .aR{transform:rotate(-140deg)}
+.throwA #A .aR{animation:toss .5s}@keyframes toss{50%{transform:rotate(-140deg)}}.throwB #B .aL{animation:tossB .5s}@keyframes tossB{50%{transform:rotate(140deg)}}
+#stage{position:relative;height:260px;background:linear-gradient(#bfe3ff,#ffe3ec 70%,#9fd49a 71%);color:#3a1621;border:1px solid var(--line);border-radius:120px 120px 14px 14px;overflow:hidden}
+.who{position:absolute;bottom:10px;width:90px;text-align:center;transition:left .7s,right .7s;font-size:.85rem}.who svg{width:90px;height:180px;display:block;overflow:visible}
+#A{left:8%}#B{right:8%}.off svg{opacity:.35;filter:grayscale(1)}
+.near #A{left:calc(50% - 88px)}.near #B{right:calc(50% - 88px)}
+.hug #A{left:calc(50% - 65px)}.hug #B{right:calc(50% - 65px)}
+.fight .who svg{animation:shake .15s 10}@keyframes shake{50%{transform:rotate(9deg)}}
+.fx{position:absolute;bottom:140px;font-size:2rem;animation:up 1.6s forwards;left:46%}@keyframes up{to{transform:translateY(-70px);opacity:0}}
+.ball{position:absolute;bottom:80px;font-size:1.6rem;animation:fly 1s forwards}@keyframes fly{0%{left:18%}50%{bottom:180px}100%{left:75%;transform:rotate(540deg)}}
+.rev{animation-direction:reverse}
+li{list-style:none;border-bottom:1px solid var(--line);padding:12px 0;display:flex;gap:10px;align-items:start}ul{padding:0;margin:0}
+li div{flex:1;overflow-wrap:anywhere}li b{font-weight:600}.done b{color:var(--soft)}.cancel b{text-decoration:line-through;color:var(--soft)}li small{display:block;color:var(--soft)}
+li button{padding:5px 10px}
+#gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}figure{margin:0;background:var(--card);padding:8px;border:1px solid var(--line)}figure img{width:100%;aspect-ratio:1;object-fit:cover}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
+#couple{display:none;position:absolute;bottom:4px;left:50%;width:210px;margin-left:-105px;animation:sway 2s ease-in-out infinite}#couple svg{width:100%;display:block}.hug .who,.kiss .who{visibility:hidden}.hug #couple,.kiss #couple{display:block}@keyframes sway{50%{transform:rotate(1.5deg)}}
+.aL{transform-origin:32px 58px}.aR{transform-origin:58px 58px}.lL{transform-origin:39px 105px}.lR{transform-origin:51px 105px}.eyes{transform-origin:45px 29px}
+.fight::before,.fight::after{content:'';position:absolute;z-index:2;bottom:140px;width:62px;height:40px;background:#fff;border:3px solid #c9a4d6;border-radius:45% 45% 45% 45%/30% 30% 30% 30%;box-shadow:inset -8px -8px 0 #eee3f4}.fight::before{left:calc(50% - 66px);animation:swingA .5s ease-in-out 5}.fight::after{left:calc(50% + 4px);animation:swingB .5s .25s ease-in-out 5}@keyframes swingA{0%,100%{transform:translate(-34px,-24px) rotate(-60deg)}50%{transform:translate(30px,8px) rotate(30deg)}}@keyframes swingB{0%,100%{transform:translate(34px,-24px) rotate(60deg)}50%{transform:translate(-30px,8px) rotate(-30deg)}}.fight #A .aR{animation:toss .5s 5}.fight #B .aL{animation:tossB .5s .25s 5}
+</style></head><body><div class="toran"></div><main>
+<h1>A Lifetime in the Making</h1><p>Everything we want to do together, kept for the day we’re old and proud.</p>
+<p id="status" role="status">Opening our journal…</p>
+
+<div id="stats"><div><b id="days">–</b>days together</div><div><b id="count">0</b>dreams done</div><div><b id="next">–</b><span id="nextT">next plan</span></div></div>
+<div class="row"><label for="since">Together since</label><input id="since" type="date"></div>
+<h2>Us, right now</h2>
+<div class="row"><select id="seat" aria-label="Which one are you?"><option value="A">I’m the first character</option><option value="B">I’m the second character</option></select><input id="name" placeholder="Your name" maxlength="20" aria-label="Your name"><select id="look" aria-label="Choose your character"><option value="0">Woman, long hair, rose kurta</option><option value="1">Man, beard, teal shirt</option><option value="2">Woman, bun, marigold saree</option><option value="3">Man, short hair, indigo shirt</option></select><button id="saveMe">Save my character</button></div>
+<div id="stage"><div class="who off" id="A"></div><div class="who off" id="B"></div><div id="couple"></div></div>
+<div class="row" id="acts"><button data-a="near">Come closer</button><button data-a="hug">Hug</button><button data-a="fight">Pillow fight</button><button data-a="ball">Throw paper ball</button><button data-a="kiss">Kiss</button><button data-a="blow">Blow a kiss</button><button data-a="dance">Dance</button><button data-a="rose">Give a flower</button></div>
+
+<h2>Our someday list</h2>
+<div class="row"><input id="text" placeholder="Something we want to do" maxlength="200" aria-label="Plan"><select id="cat" aria-label="Kind"><option>Places to visit</option><option>Things to explore</option><option>Things to do together</option><option>Old age dreams</option></select><input id="due" type="date" aria-label="Do it by"><button class="go" id="add">Add to our list</button></div>
+<div class="row" id="filters"><button class="on" data-f="all">Everything</button><button data-f="todo">Coming up</button><button data-f="done">Done together</button><button data-f="cancel">Struck off</button></div>
+<ul id="list"></ul>
+
+<h2>Little love notes</h2>
+<div class="row"><input id="note" maxlength="300" placeholder="Write something sweet" aria-label="Love note"><button class="go" id="send">Leave note</button></div><ul id="notes"></ul>
+<h2>Our photos</h2>
+<div class="row"><input id="cap" placeholder="Caption" maxlength="100" aria-label="Photo caption"><input id="file" type="file" accept="image/*" aria-label="Choose a photo"></div>
+<div id="gal"></div>
+<div class="row" style="margin:32px 0"><button id="keep" hidden>Save an offline copy of our list</button></div>
+</main>
+<div id="gate" style="position:fixed;inset:0;z-index:20;background:var(--bg);display:grid;place-content:center;text-align:center;gap:16px;padding:24px"><h2 style="margin:0">A Lifetime in the Making</h2><button class="go" id="login">Sign in with Google</button><p id="gmsg">Just for the two of us.</p></div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="config.js"></script>
+<script>
+(()=>{const C=window.CONFIG,msg=t=>document.getElementById('gmsg').textContent=t,btn=document.getElementById('login');
+if(!window.firebase||!C||!C.firebase.apiKey){btn.hidden=true;msg('Setup isn’t finished yet.');window.claude={use:()=>new Promise(()=>{})};return}
+firebase.initializeApp(C.firebase);const auth=firebase.auth(),db=firebase.firestore();let ok;const ready=new Promise(r=>ok=r);
+btn.onclick=()=>auth.signInWithPopup(new firebase.auth.GoogleAuthProvider()).catch(()=>msg('Sign-in didn’t work. Open this link in Chrome or Safari and try again.'));
+auth.onAuthStateChanged(u=>{if(!u)return;db.doc('meta/us').get().then(()=>{document.getElementById('gate').remove();ok(u)}).catch(e=>{if(e.code==='permission-denied'){msg('This journal is private. Please use your invited Gmail.');auth.signOut()}else msg('Couldn’t connect. Check your internet and reload.')})});
+const shrink=async f=>{const url=URL.createObjectURL(f),im=new Image();im.src=url;await im.decode();let size=1200,out;do{const k=Math.min(1,size/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);out=c.toDataURL('image/jpeg',.75);size*=.8}while(out.length>700000);URL.revokeObjectURL(url);return{id:out}};
+const room=u=>{const me=db.doc('presence/'+u.uid);let mine={},peers=[],cb;
+const tell=()=>cb&&cb({peers:peers.filter(p=>Date.now()-p.t<60000).map(p=>({presence:p}))});
+const beat=()=>document.hidden?0:me.set({...mine,t:Date.now()});
+setInterval(()=>{beat();tell()},25000);document.addEventListener('visibilitychange',()=>document.hidden?me.delete():beat());
+return{presence:async p=>{mine=p;await beat()},onPeers:f=>{cb=f;db.collection('presence').onSnapshot(s=>{peers=s.docs.map(d=>d.data());tell()})},
+emit:(t,data)=>db.doc('live/act').set({...data,uid:u.uid,t:Date.now()}),
+on:(t,f)=>{let first=true;db.doc('live/act').onSnapshot(d=>{const x=d.data();if(!first&&x&&x.uid!==u.uid)f({data:x});first=false})}}};
+window.claude={use:async n=>{const u=await ready;if(n==='db')return db;if(n==='assets')return{upload:shrink};if(n==='room')return room(u);
+return{save:async({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/plain'}));a.download=filename;a.click()}}}}})();
+</script>
+<script>
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
+const LOOKS=[{h:'#241416',c:'#8e2f4f',s:'#d9a07e',f:1,t:'long'},{h:'#1d1412',c:'#215e63',s:'#c68b66',f:0,t:'beard'},{h:'#2b1a14',c:'#c77d12',s:'#c98f6a',f:1,t:'bun'},{h:'#15121c',c:'#35407a',s:'#dca988',f:0,t:'short'}];
+const ln=(k,d,col,w)=>`<path class="${k}" d="${d}" stroke="${col}" stroke-width="${w}" stroke-linecap="round" fill="none"/>`;
+const chibi=i=>{const o=LOOKS[i]||LOOKS[0],{h,c,s,f}=o;
+const back=o.t==='long'?`<path d="M30 27Q29 8 45 9t15 18q1 24 7 40-12 8-22 4-10 4-22-4 6-16 7-40z" fill="${h}"/>`:o.t==='bun'?`<circle cx="45" cy="9" r="8" fill="${h}"/>`:'';
+return `<svg viewBox="0 0 90 180">${ln('lL','M39 105L38 172','#2e3550',9)}${ln('lR','M51 105L52 172','#2e3550',9)}<g class="torso">${back}${ln('aL','M32 58Q24 82 23 106',s,6)}${ln('aR','M58 58Q66 82 67 106',s,6)}<path d="M41 40h8v12h-8z" fill="${s}"/><path d="${f?'M38 49Q45 54 52 49q9 2 8 12l-6 22 10 44q-19 7-38 0l10-44-6-22q-1-10 8-12z':'M37 49l8 5 8-5q12 3 10 16l-7 45H34l-7-45q-2-13 10-16z'}" fill="${c}"/>${o.t==='bun'?'<path d="M34 55L62 98 68 127 52 131 31 66z" fill="#a8263f"/>':''}<ellipse cx="45" cy="28" rx="13.5" ry="17" fill="${s}"/><path d="M31 28Q29 9 45 10t14 18q-4-9-8-12-8 8-20 12z" fill="${h}"/>${o.t==='beard'?`<path d="M32 31q2 17 13 17t13-17q-4 8-8 7-5-3-10 0-4 1-8-7z" fill="${h}"/>`:''}<path d="M36 25q3-2 6 0M48 25q3-2 6 0M45 29l-1 6h3" stroke="#3a1c18" stroke-width="1.2" fill="none"/><g class="eyes" fill="#26140f"><ellipse cx="39" cy="29" rx="2" ry="1.5"/><ellipse cx="51" cy="29" rx="2" ry="1.5"/></g><path d="M40 40q5 3 10 0" stroke="#8f3440" stroke-width="2" fill="none"/></g></svg>`};
+const couple=a=>{const x=a==='kiss'?11:15;
+const body=(o,dy)=>`${ln('','M72 148L70 232','#2e3550',11)}<path d="M66 70q14-4 20 8 8 14 0 28l-2 20q4 20 10 36-18 8-36 0l6-40q-8-42 2-52z" fill="${o.c}"/><g transform="translate(0 ${dy}) ${a==='kiss'?'rotate(-7 74 62)':''}"><path d="M68 60h11v17H68z" fill="${o.s}"/>${o.f?`<path d="M80 31Q56 24 54 50q0 28-12 52 18 10 31-2l-3-40z" fill="${o.h}"/>`:''}${o.t==='bun'?`<circle cx="55" cy="46" r="10" fill="${o.h}"/>`:''}<path d="M58 48q0-18 17-18 15 0 15 16l4 8-5 2q1 12-6 14-18 4-25-22z" fill="${o.s}"/><path d="M57 52Q52 28 75 28q15 1 16 17-12-2-19-8-1 12-15 15z" fill="${o.h}"/>${o.t==='beard'?`<path d="M72 55q2 12 17 7 1 10-9 10-9-3-8-17z" fill="${o.h}"/>`:''}<path d="M80 48q3 2 6 0" stroke="#26140f" stroke-width="1.6" fill="none"/><path d="M85 60h5" stroke="#8f3440" stroke-width="2.4"/></g>`;
+const arm=(o,d,e)=>ln('',d,o.c,10)+`<circle cx="${e[0]}" cy="${e[1]}" r="5" fill="${o.s}"/>`;
+const A=LOOKS[chars.A.look]||LOOKS[0],B=LOOKS[chars.B.look]||LOOKS[1],g=(t,m)=>`<g transform="${m?'translate(200 0) scale(-1 1) ':''}translate(${x} 0)">${t}</g>`;
+return `<svg viewBox="0 0 200 235">${g(body(A,0))}${g(body(B,-4),1)}${g(arm(A,`M70 82Q94 138 ${142-x} 112`,[142-x,112]))}${g(arm(B,`M70 80Q98 ${a==='kiss'?122:92} ${140-x} ${a==='kiss'?126:94}`,[140-x,a==='kiss'?126:94]),1)}</svg>`};
+const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}};
+let chars={A:{look:0,name:''},B:{look:1,name:''}},here=new Set(),items=[],filter='all',db,room,assets,timer;
+$('seat').value=store('seat')||'A';
+function drawChars(){for(const s of['A','B']){const c=chars[s],n=$(s);n.innerHTML=chibi(c.look);const on=here.has(s);n.append((c.name||(s==='A'?'First':'Second'))+(on?' · here':' · away'));n.classList.toggle('off',!on)}}
+function fillMe(){const c=chars[$('seat').value];$('name').value=c.name;$('look').value=c.look}
+function play(a,from){const s=$('stage');clearTimeout(timer);s.className='';void s.offsetWidth;
+const fx=(t,c)=>{const e=el('span',t,c);s.append(e);setTimeout(()=>e.remove(),1700)};
+const end=ms=>timer=setTimeout(()=>s.className='',ms);
+if(a==='hug'||a==='kiss'){s.className='near walk';timer=setTimeout(()=>{$('couple').innerHTML=couple(a);s.className=a;fx(a==='kiss'?'💋':'💞','fx');end(3500)},800);return}
+if(a==='ball'||a==='rose'){s.className='throw'+from;fx(a==='rose'?'🌹':'📄',from==='B'?'ball rev':'ball')}else{s.className={near:'near walk',fight:'near fight walk',dance:'dance'}[a]||'';fx({near:'✨',fight:'💥',blow:'😘',dance:'🎶'}[a]||'✨','fx')}
+if(a==='fight')for(let k=0;k<8;k++){const e=el('span','🪶','fx');e.style.left=20+k*8+'%';e.style.bottom=100+(k%3)*35+'px';e.style.animationDelay=k*.15+'s';s.append(e);setTimeout(()=>e.remove(),2800)}
+end(2800)}
+function drawStats(){$('count').textContent=items.filter(i=>i.status==='done').length;const now=new Date().setHours(0,0,0,0),days=d=>Math.round((new Date(d+'T00:00')-now)/864e5);const n=items.filter(i=>i.status==='todo'&&i.due&&days(i.due)>=0).sort((a,b)=>a.due.localeCompare(b.due))[0];$('next').textContent=n?days(n.due)+'d':'–';$('nextT').textContent=n?'until '+n.text:'next plan';const v=$('since').value;$('days').textContent=v&&days(v)<=0?-days(v):'–'}
+function drawList(){drawStats();const u=$('list');u.textContent='';const shown=items.filter(i=>filter==='all'||i.status===filter).sort((a,b)=>(a.status!=='todo')-(b.status!=='todo')||(a.due||'9999').localeCompare(b.due||'9999'));
+if(!shown.length)u.append(el('p',filter==='todo'||filter==='all'?'Nothing planned yet. Add the first thing you dream of doing.':'Nothing here yet.'));
+for(const i of shown){const li=el('li','',i.status),d=el('div');d.append(el('b',i.text),el('small',i.cat+(i.due?', by '+i.due:'')+(i.by?', added by '+i.by:'')+(i.status==='done'?', done together 🎉':i.status==='cancel'?', struck off':'')));
+const set=(label,st,aria)=>{const b=el('button',label);b.setAttribute('aria-label',aria);b.onclick=()=>save(()=>db.doc('items/'+i.id).update({status:st}));return b};
+li.append(i.status==='done'?set('✅','todo','Mark as not done'):set('⬜','done','Mark as done'),d,i.status==='cancel'?set('Restore','todo','Restore'):set('Strike','cancel','Strike off'));
+const t=el('input');t.type='date';t.value=i.due||'';t.setAttribute('aria-label','Change date');t.style.width='42px';t.onchange=()=>save(()=>db.doc('items/'+i.id).update({due:t.value}));li.append(t);u.append(li)}}
+async function save(fn){if(!db){$('status').textContent='Saving isn’t available in this view.';return false}try{await fn();$('status').textContent='Saved for both of us.';return true}catch(e){$('status').textContent='That didn’t save. Check your internet and try again.';return false}}
+$('add').onclick=async()=>{const text=$('text').value.trim();if(!text)return $('text').focus();if(await save(()=>db.collection('items').add({text,cat:$('cat').value,due:$('due').value,status:'todo',by:chars[$('seat').value].name,at:Date.now()}))){$('text').value='';$('due').value=''}};
+$('filters').onclick=e=>{const f=e.target.dataset.f;if(!f)return;filter=f;for(const b of $('filters').children)b.classList.toggle('on',b===e.target);drawList()};
+$('seat').onchange=()=>{store('seat',$('seat').value);fillMe();room&&room.presence({seat:$('seat').value}).catch(()=>{})};
+$('saveMe').onclick=()=>{const s=$('seat').value,c={name:$('name').value.trim(),look:+$('look').value};chars[s]=c;drawChars();save(()=>db.doc('chars/'+s).set(c))};
+$('acts').onclick=e=>{const a=e.target.dataset.a;if(!a)return;const from=$('seat').value;play(a,from);room&&room.emit('act',{a,from}).catch(()=>{})};
+$('file').onchange=async()=>{const f=$('file').files[0];if(!f)return;if(!assets||!db){$('status').textContent='Photo upload isn’t available in this view.';return}
+$('status').textContent='Adding photo…';await save(async()=>{const r=await assets.upload(f);await db.collection('photos').add({asset:r.id,cap:$('cap').value,at:Date.now()})});$('cap').value='';$('file').value=''};
+$('since').onchange=()=>{drawStats();save(()=>db.doc('meta/us').set({since:$('since').value}))};
+$('send').onclick=async()=>{const text=$('note').value.trim();if(text&&await save(()=>db.collection('notes').add({text,by:chars[$('seat').value].name,at:Date.now()})))$('note').value=''};
+drawChars();fillMe();drawList();
+(async()=>{if(!window.claude){$('status').textContent='Preview only. Publish to save and share.';return}
+db=await claude.use('db');assets=await claude.use('assets');room=await claude.use('room');const dl=await claude.use('downloads');
+if(db){$('status').textContent='';const fail=()=>$('status').textContent='Couldn’t load the journal. Reopen the page to try again.';
+db.collection('items').onSnapshot(s=>{items=s.docs.map(d=>({...d.data(),id:d.id}));drawList()},fail);
+db.collection('chars').onSnapshot(s=>{s.docs.forEach(d=>chars[d.id]=d.data());drawChars();if(document.activeElement!==$('name'))fillMe()},fail);
+db.collection('meta').onSnapshot(s=>{s.docs.forEach(d=>{if(d.id==='us')$('since').value=d.data().since||''});drawStats()},fail);
+db.collection('notes').onSnapshot(s=>{const u=$('notes');u.textContent='';s.docs.map(d=>d.data()).sort((a,b)=>b.at-a.at).forEach(n=>{const li=el('li'),d=el('div');d.append(el('b',n.text),el('small',(n.by||'With love')+', '+new Date(n.at).toLocaleDateString()));li.append(d);u.append(li)})},fail);
+db.collection('photos').onSnapshot(s=>{const g=$('gal');g.textContent='';s.docs.map(d=>d.data()).sort((a,b)=>b.at-a.at).forEach(p=>{const f=el('figure'),m=el('img');m.src=p.asset;m.alt=p.cap||'Our photo';f.append(m,el('figcaption',p.cap));g.append(f)})},fail)}
+else $('status').textContent='Couldn’t connect to our journal.';
+if(room){room.on('act',m=>{if(!m.sameTab&&m.data)play(m.data.a,m.data.from)});room.onPeers(({peers})=>{here=new Set(peers.map(p=>p.presence.seat));drawChars()});room.presence({seat:$('seat').value}).catch(()=>{})}
+if(dl){$('keep').hidden=false;$('keep').onclick=()=>dl.save({filename:'our-lifetime-list.txt',data:items.map(i=>`[${i.status}] ${i.text} (${i.cat}${i.due?', by '+i.due:''})`).join('\n')}).catch(()=>{})}})();
+</script></body></html>
